@@ -6,7 +6,11 @@ You plan in a chat (Claude.ai, say), then start Claude Code, Codex or Cursor wit
 
 ## Demo
 
-<a href="docs/media/demo.mp4"><img src="docs/media/poster.png" width="800" alt="Video poster: the Stack and Already decided against sections of a generated kickoff prompt, with [decided] and [proposed] tags highlighted"></a>
+
+
+https://github.com/user-attachments/assets/b0f27d84-35d5-48ea-a56d-976f1bb20bd2
+
+
 
 <sub>36 s, no audio. Every line of prompt text on screen is copied from the real run in <a href="examples/voice-memo-transcriber.md">examples/</a>; only the labels were added.</sub>
 
