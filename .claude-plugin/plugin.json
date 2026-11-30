@@ -1,0 +1,10 @@
+{
+  "name": "plan-to-agent-handoff",
+  "version": "1.0.0",
+  "description": "Turn a planning chat into a paste-ready kickoff prompt for a fresh coding-agent session.",
+  "author": { "name": "unio207" },
+  "homepage": "https://github.com/unio207/plan-to-agent-handoff",
+  "repository": "https://github.com/unio207/plan-to-agent-handoff",
+  "license": "MIT",
+  "keywords": ["handoff", "prompt", "planning", "skills"]
+}

@@ -68,7 +68,7 @@ An item is a gap if it is missing, ambiguous, `[proposed]` without confirmation,
 ## Phase 4: Ask
 
 Ask about the gaps before writing.
-- Use AskUserQuestion when available: up to 4 questions per round, multiple choice, most likely answer first and marked (Recommended) when there is a sensible default. The user can always type their own answer. Use multiSelect for "which of these do you already have" questions. Without that tool, ask a short numbered list with suggested defaults.
+- Use AskUserQuestion when available: up to 4 questions per round, multiple choice, most likely answer first and marked (Recommended) when there is a sensible default. The user can always type their own answer. Use multiSelect for "which of these do you already have" questions. Without that tool, ask a numbered multiple-choice list with the same limits (at most 4 questions per round), the default marked (Recommended), and a one-line reply format such as "1a 2b 3a".
 - Ask only what Phase 3 flagged. Never ask about something already settled.
 - Priority: blockers for the first task, then the destination agent, then `needs-user` requirements, then everything else.
 - At most 2 rounds. After that, fill remaining gaps with reasonable defaults and list each under "Assumptions".
@@ -79,7 +79,7 @@ Ask about the gaps before writing.
 
 ### Part A: the kickoff prompt (always)
 
-One fenced code block, written in the user's first person as if they typed it. Target 600 to 1000 words for the body; move bulk into the Appendix or into files rather than exceeding it.
+One fenced code block, written in the user's first person as if they typed it. Keep the body (everything before the Appendix) under 1000 words. If it runs longer, move detailed behaviour specs into the Appendix or into a file under "Before you paste", and cut restated context.
 
 ```
 [One or two sentences: what is being built and why.]
@@ -139,7 +139,7 @@ Drop any section with nothing in it.
 
 ### Part B: context-file block (optional)
 
-If the user wants it, add a second fenced block with durable content for `CLAUDE.md` (Claude Code) or `AGENTS.md` (others, or unknown destination): project one-liner, stack, constraints, rejected approaches, and working preferences. These apply to every session; the kickoff prompt's First task applies to one. When Part B is included, keep "How I want you to work" in Part A to a single line pointing at the context file, and tell the agent to create the file from the block if it does not exist.
+Include only preferences and constraints from the conversation, the user's answers, or saved preferences; anything else goes under Assumptions in Part A, never into the context file. If the user wants it, add a second fenced block with durable content for `CLAUDE.md` (Claude Code) or `AGENTS.md` (others, or unknown destination): project one-liner, stack, constraints, rejected approaches, and working preferences. These apply to every session; the kickoff prompt's First task applies to one. When Part B is included, keep "How I want you to work" in Part A to a single line pointing at the context file, and tell the agent to create the file from the block if it does not exist.
 
 ### After the blocks
 
@@ -164,5 +164,7 @@ If the user wants it, add a second fenced block with durable content for `CLAUDE
 - Every Setup item has exactly one of Verify, Acquire, or Ask.
 - No secret values anywhere.
 - First task has a definition of done and a stop checkpoint.
+- Prompt body is under 1000 words.
+- No more than 4 questions were asked per round.
 - Every precise artifact is either verbatim in the Appendix or saved as a file and referenced by path.
 - Nothing appears that the conversation, answers, or preferences do not support, except items under Assumptions.

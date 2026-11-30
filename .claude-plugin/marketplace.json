@@ -1,0 +1,12 @@
+{
+  "name": "unio207-handoff",
+  "owner": { "name": "unio207" },
+  "description": "Skills for handing planning work to coding agents.",
+  "plugins": [
+    {
+      "name": "plan-to-agent-handoff",
+      "source": "./",
+      "description": "Turn a planning chat into a paste-ready kickoff prompt for a fresh coding-agent session."
+    }
+  ]
+}
